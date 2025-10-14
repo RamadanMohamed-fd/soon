@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Badee</title>
+    <!-- Add Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background: #f15829;
+        color: #fff;
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .wrapper {
+        text-align: center;
+        animation: fadeIn 1000ms ease;
+        padding: 20px;
+        /* max-width: 600px; */
+      }
+
+      h1 {
+        font-size: 100px;
+        margin-bottom: 0;
+        line-height: 1;
+        font-weight: 700;
+      }
+
+      .dot {
+        /* position: absolute; */
+        padding: 3px 40px;
+        font-size: 10px;
+        background-color: #1f299c;
+        color: #1f299c;
+      }
+
+      p {
+        font-size: 70px;
+        font-weight: 600;
+        margin-top: 20px;
+        /* color: white; */
+        margin-bottom: 0px;
+        font-family: "Rajdhani", sans-serif;
+      }
+
+      .icons {
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      .icons a {
+        display: inline-block;
+        margin: 0 10px;
+        text-decoration: none;
+      }
+
+      .icons i,
+      .icons .icon-container {
+        color: #1f299c;
+        background: #fff;
+        height: 35px;
+        width: 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        border: 2px solid #fff;
+        transition: all 300ms ease;
+        font-size: 20px;
+      }
+
+      .icons i:hover,
+      .icons i:active,
+      .icons .icon-container:hover,
+      .icons .icon-container:active {
+        color: #fff;
+        background: none;
+        cursor: pointer;
+        transform: scale(1.2);
+      }
+
+      /* Twitter/X SVG icon styling */
+      .twitter-icon {
+        width: 18px;
+        height: 18px;
+        fill: #1f299c;
+        transition: all 300ms ease;
+      }
+
+      .icons a:hover .twitter-icon {
+        fill: #fff;
+      }
+
+      /* Floating WhatsApp Button */
+      .whatsapp-float {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background-color: #25d366;
+        color: white;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        transition: all 0.3s ease;
+        z-index: 1000;
+        animation: pulse 2s infinite;
+        text-decoration: none;
+      }
+
+      .whatsapp-float:hover {
+        transform: scale(1.1);
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+        }
+        70% {
+          box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+        }
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        h1 {
+          font-size: 60px;
+        }
+
+        p {
+          font-size: 30px;
+        }
+
+        .dot {
+          padding: 0px 30px;
+        }
+
+        .whatsapp-float {
+          width: 50px;
+          height: 50px;
+          font-size: 25px;
+          bottom: 20px;
+          right: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div>
+        <h1>Coming Soon <span class="dot">-</span></h1>
+      </div>
+      <p>IT Solutions</p>
+
+      <div class="icons">
+        <a
+          href="https://x.com/badeeksa?s=11&t=COkjP96e8QoQotj0gI665A"
+          target="_blank"
+        >
+          <div class="icon-container">
+            <svg
+              class="twitter-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 512 512"
+            >
+              <path
+                d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"
+              />
+            </svg>
+          </div>
+        </a>
+        <a href="https://wa.me/966553910099" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a
+          href="https://www.instagram.com/badee_ksa?igsh=b3ExZ3FpamN6ZjAw"
+          target="_blank"
+        >
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a
+          href="https://www.facebook.com/share/17mmAyUyCh/?mibextid=wwXIfr"
+          target="_blank"
+        >
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.linkedin.com/company/badee-sa/" target="_blank">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/966553910099" class="whatsapp-float" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+      // Update WhatsApp numbers (replace with actual numbers)
+      document.addEventListener("DOMContentLoaded", function () {
+        // Update the WhatsApp links with your actual phone number
+        const whatsappNumber = "966553910099"; // Replace with your actual number
+        const whatsappLinks = document.querySelectorAll('a[href*="wa.me"]');
+
+        whatsappLinks.forEach((link) => {
+          link.href = `https://wa.me/${whatsappNumber}`;
+        });
+      });
+    </script>
+  </body>
+</html>
